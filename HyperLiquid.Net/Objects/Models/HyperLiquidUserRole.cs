@@ -31,9 +31,9 @@ namespace HyperLiquid.Net.Objects.Models
         [JsonPropertyName("user")]
         public string? User { get; set; }
         /// <summary>
-        /// ["<c>master</c>"] Address of the master account of the sub account
+        /// ["<c>master</c>"] Public address of the master account
         /// </summary>
         [JsonPropertyName("master")]
-        public string? Master { get; set; }
+        public string? MasterAddress { get; set; }
     }
 }
